@@ -65,7 +65,7 @@ sudo docker run -it    -v  /home/CBRFL:/home/run  openfheorg/openfhe-docker  bas
 Bash run_scrpits(1-7).sh to get the **corresponding** experiment results of our paper. We recommend you have 16+cpus and 48G memory to run our sciprts.
 ```
 run_scrpits1.sh produces results in logs1/ of table 1
-run_scrpits2.sh produces results in logs2/ of table 2
+run_scrpits2.sh produces results in logs2/ of table 3
 run_scrpits3.sh produces results in logs3/ of figure 7a
 run_scrpits4.sh produces results in logs4/ of figure 7b
 run_scrpits5.sh produces results in logs5/ of figure 7c
